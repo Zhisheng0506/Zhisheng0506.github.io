@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 146">
+ <defs>
+  <linearGradient id="board" x2=".6" y2="1"><stop stop-color="#512305"/><stop offset=".46" stop-color="#c47215"/><stop offset="1" stop-color="#6a2c09"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#ec992f"/><stop offset=".6" stop-color="#ffe196"/><stop offset="1" stop-color="#edad4d"/></linearGradient>
+  <pattern id="pins" width="9" height="26" patternUnits="userSpaceOnUse"><rect width="6" height="24" rx="1" fill="#ffe3a4"/></pattern>
+  <g id="via"><circle r="5" fill="#ffdf8c"/><circle r="2.6" fill="#54260c"/></g>
+ </defs>
+ <rect width="240" height="146" fill="url(#board)"/>
+ <g transform="rotate(-18 120 73)">
+  <g stroke="url(#gold)" stroke-width="3.4" fill="none">
+   <path d="M-30 10H74L110 46H270M-30 18H70L106 54H270M-30 26H66L102 62H270M-30 34H62L98 70H127M135 70H270M-30 42H58L94 78H270M-30 50H54L90 86H270M-30 58H50L86 94H270M-30 66H46L82 102H270"/>
+   <path d="M94 -30V12L120 38H265M102 -30V8L124 30H270M110 -30V4L128 22H270M-20 76H40L78 114V190M-20 84H36L70 118V190M-20 92H32L62 122V190M110 190V128L128 110H270M118 190V132L132 118H270"/>
+  </g>
+  <rect x="125" y="-1" width="115" height="16" fill="url(#pins)"/>
+  <rect x="138" y="130" width="115" height="24" fill="url(#pins)"/>
+  <use href="#via" x="92" y="117"/><use href="#via" x="105" y="117"/><use href="#via" x="81" y="2"/>
+ </g>
+ <g stroke="#00ffe2" fill="none" stroke-width="2">
+  <path d="M107 56V44H119M143 44H155V56M107 77V89H119M143 89H155V77"/>
+  <circle cx="131" cy="67" r="11" stroke-width="1.2"/>
+ </g>
+</svg>
